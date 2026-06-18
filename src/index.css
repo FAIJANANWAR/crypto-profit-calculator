@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-darkbg-950 text-slate-100 font-sans antialiased;
+  }
+}
+
+/* Custom background grid pattern */
+.bg-grid-pattern {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
+
+/* Glowing ambient blobs */
+.radial-glow-emerald {
+  background: radial-gradient(circle 600px at 20% 300px, rgba(16, 185, 129, 0.07), transparent 70%);
+}
+
+.radial-glow-indigo {
+  background: radial-gradient(circle 600px at 80% 600px, rgba(99, 102, 241, 0.05), transparent 70%);
+}
+
+/* Glassmorphism panel styles */
+.glass-card {
+  @apply bg-darkbg-900/60 backdrop-blur-xl border border-darkbg-700/50 shadow-2xl;
+}
+
+.glass-card-hover {
+  @apply transition-all duration-300 hover:border-darkbg-600/80 hover:bg-darkbg-900/80;
+}
+
+/* Hide number input spinners for cleaner input fields */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-darkbg-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-darkbg-700 rounded-full hover:bg-darkbg-600 transition-colors;
+}
